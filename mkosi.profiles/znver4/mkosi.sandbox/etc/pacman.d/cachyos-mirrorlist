@@ -1,0 +1,2 @@
+Server = https://mirror.cachyos.org/repo/$arch/$repo
+Server = https://cdn77.cachyos.org/repo/$arch/$repo

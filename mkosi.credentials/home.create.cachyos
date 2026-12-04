@@ -1,0 +1,17 @@
+{
+    "userName": "cachyos",
+    "uid": 1000,
+    "gid": 1000,
+    "disposition": "regular",
+    "enforcePasswordPolicy": false,
+    "memberOf": [
+        "wheel",
+        "systemd-journal"
+    ],
+    "secret": {
+        "password": ["cachyos"]
+    },
+    "privileged": {
+        "hashedPassword": ["$6$qRMmzvfWGWZckJsv$fNArmgAWKWwJJ6rK2j9kj5D4UWW.YR5UIC4luAiZ7IxQpcYn0WzBfmUBW6ZmKXgdHOL4i66dTYCXYV4MlEYwU."]
+    }
+}
